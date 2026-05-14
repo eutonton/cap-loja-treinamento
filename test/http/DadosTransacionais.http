@@ -1,0 +1,108 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### PedidoHeader
+# @name PedidoHeader_GET
+GET {{server}}/odata/v4/dados-transacionais/PedidoHeader
+Authorization: Basic {{username}}:{{password}}
+
+
+### PedidoHeader
+# @name PedidoHeader_POST
+POST {{server}}/odata/v4/dados-transacionais/PedidoHeader
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "305809c6-4f0b-4dd0-a0a4-c9344f9c9485",
+  "numeroPedido": "numeroPedido-305809",
+  "cliente": "cliente-305809",
+  "valorTotal": 1143375798238.65,
+  "status": "PENDENTE",
+  "itens": [
+    {
+      "item": 4280917,
+      "quantidade": 2010622814280.53,
+      "precoUnitario": 8957009176734.35,
+      "valorTotal": 5995892064507.08,
+      "precDescon": 7370824669969.86,
+      "createdAt": "2021-10-19T00:00:00.000Z",
+      "createdBy": "createdBy.2jr6d@example.com",
+      "modifiedAt": "2001-12-19T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.2jr6d@example.net"
+    },
+    {
+      "item": 4280918,
+      "quantidade": 1413325620070.63,
+      "precoUnitario": 3822034423172.61,
+      "valorTotal": 1298672137200.67,
+      "precDescon": 9245758974850.86,
+      "createdAt": "2003-09-15T00:00:00.000Z",
+      "createdBy": "createdBy.2jr6e@example.net",
+      "modifiedAt": "2007-11-29T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.2jr6e@example.org"
+    }
+  ],
+  "createdAt": "2006-08-11T00:00:00.000Z",
+  "createdBy": "createdBy.6jyp@example.org",
+  "modifiedAt": "2010-08-09T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.6jyp@example.net"
+}
+
+
+### PedidoHeader
+# @name PedidoHeader_PATCH
+PATCH {{server}}/odata/v4/dados-transacionais/PedidoHeader/305809c6-4f0b-4dd0-a0a4-c9344f9c9485
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "305809c6-4f0b-4dd0-a0a4-c9344f9c9485",
+  "numeroPedido": "numeroPedido-305809",
+  "cliente": "cliente-305809",
+  "valorTotal": 1143375798238.65,
+  "status": "PENDENTE",
+  "itens": [
+    {
+      "item": 4280917,
+      "quantidade": 2010622814280.53,
+      "precoUnitario": 8957009176734.35,
+      "valorTotal": 5995892064507.08,
+      "precDescon": 7370824669969.86,
+      "createdAt": "2021-10-19T00:00:00.000Z",
+      "createdBy": "createdBy.2jr6d@example.com",
+      "modifiedAt": "2001-12-19T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.2jr6d@example.net"
+    },
+    {
+      "item": 4280918,
+      "quantidade": 1413325620070.63,
+      "precoUnitario": 3822034423172.61,
+      "valorTotal": 1298672137200.67,
+      "precDescon": 9245758974850.86,
+      "createdAt": "2003-09-15T00:00:00.000Z",
+      "createdBy": "createdBy.2jr6e@example.net",
+      "modifiedAt": "2007-11-29T00:00:00.000Z",
+      "modifiedBy": "modifiedBy.2jr6e@example.org"
+    }
+  ],
+  "createdAt": "2006-08-11T00:00:00.000Z",
+  "createdBy": "createdBy.6jyp@example.org",
+  "modifiedAt": "2010-08-09T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.6jyp@example.net"
+}
+
+
+### PedidoHeader
+# @name PedidoHeader_DELETE
+DELETE {{server}}/odata/v4/dados-transacionais/PedidoHeader/305809c6-4f0b-4dd0-a0a4-c9344f9c9485
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### PedidoItem
+# @name PedidoItem_GET
+GET {{server}}/odata/v4/dados-transacionais/PedidoItem
+Authorization: Basic {{username}}:{{password}}

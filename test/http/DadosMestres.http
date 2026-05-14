@@ -1,0 +1,107 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Materiais
+# @name Materiais_GET
+GET {{server}}/odata/v4/dados-mestres/Materiais
+Authorization: Basic {{username}}:{{password}}
+
+
+### Materiais
+# @name Materiais_POST
+POST {{server}}/odata/v4/dados-mestres/Materiais
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "28847641-1d2a-4c22-a860-a7c053cdf797",
+  "codigo": "o-28847641",
+  "descriao": "descriao-28847641",
+  "precoBase": 6980639404382.73,
+  "unidade": "PC",
+  "ativo": false,
+  "createdAt": "2013-03-24T00:00:00.000Z",
+  "createdBy": "createdBy.h6azd@example.com",
+  "modifiedAt": "2023-08-30T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.h6azd@example.net"
+}
+
+
+### Materiais
+# @name Materiais_PATCH
+PATCH {{server}}/odata/v4/dados-mestres/Materiais/28847641-1d2a-4c22-a860-a7c053cdf797
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "28847641-1d2a-4c22-a860-a7c053cdf797",
+  "codigo": "o-28847641",
+  "descriao": "descriao-28847641",
+  "precoBase": 6980639404382.73,
+  "unidade": "PC",
+  "ativo": false,
+  "createdAt": "2013-03-24T00:00:00.000Z",
+  "createdBy": "createdBy.h6azd@example.com",
+  "modifiedAt": "2023-08-30T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.h6azd@example.net"
+}
+
+
+### Materiais
+# @name Materiais_DELETE
+DELETE {{server}}/odata/v4/dados-mestres/Materiais/28847641-1d2a-4c22-a860-a7c053cdf797
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Funcionario
+# @name Funcionario_GET
+GET {{server}}/odata/v4/dados-mestres/Funcionario
+Authorization: Basic {{username}}:{{password}}
+
+
+### Funcionario
+# @name Funcionario_POST
+POST {{server}}/odata/v4/dados-mestres/Funcionario
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "23435552-1ea0-4047-af8f-8de9bae64e92",
+  "maticula": "maticula-23435552",
+  "nome": "nome-23435552",
+  "email": "email-23435552",
+  "ativo": true,
+  "createdAt": "2016-05-04T00:00:00.000Z",
+  "createdBy": "createdBy.dyazk@example.net",
+  "modifiedAt": "2002-11-29T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.dyazk@example.com"
+}
+
+
+### Funcionario
+# @name Funcionario_PATCH
+PATCH {{server}}/odata/v4/dados-mestres/Funcionario/23435552-1ea0-4047-af8f-8de9bae64e92
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "23435552-1ea0-4047-af8f-8de9bae64e92",
+  "maticula": "maticula-23435552",
+  "nome": "nome-23435552",
+  "email": "email-23435552",
+  "ativo": true,
+  "createdAt": "2016-05-04T00:00:00.000Z",
+  "createdBy": "createdBy.dyazk@example.net",
+  "modifiedAt": "2002-11-29T00:00:00.000Z",
+  "modifiedBy": "modifiedBy.dyazk@example.com"
+}
+
+
+### Funcionario
+# @name Funcionario_DELETE
+DELETE {{server}}/odata/v4/dados-mestres/Funcionario/23435552-1ea0-4047-af8f-8de9bae64e92
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
